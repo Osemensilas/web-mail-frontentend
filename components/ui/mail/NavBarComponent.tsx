@@ -31,7 +31,7 @@ const NavBarComponent = () => {
         <>
         <div className={`h-max flex
             ${openNav ? "fixed top-0 left-0 w-full z-50" : "w-2/10"}
-            ${pathname === "/" || pathname === "/login" || pathname === "/create-mail" ? "hidden" : ""}
+            ${pathname === "/" || pathname === "/login" || pathname === "/create-mail" || pathname === "/create-mail/personal-mail" || pathname === "/create-mail/business-mail" ? "hidden" : ""}
             `}>
             <div className={`px-4 py-5 sm:flex flex-col gap-5
                 ${openNav ? "bg-background h-screen w-3/4" : "h-max w-full hidden"} 
